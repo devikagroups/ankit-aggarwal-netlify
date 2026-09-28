@@ -250,29 +250,6 @@
   .detail-table td:first-child{font-family:var(--mono); font-size:.72rem; text-transform:uppercase; letter-spacing:.06em; color:var(--coral-dark); width:200px; font-weight:500; border-radius:var(--r-sm) 0 0 var(--r-sm);}
   .detail-table td:last-child{border-radius:0 var(--r-sm) var(--r-sm) 0;}
 
-  /* ---------- Directorships ---------- */
-  .din-strip{
-    display:flex; flex-wrap:wrap; gap:14px; margin-bottom:36px;
-  }
-  .din-strip div{flex:1; min-width:160px; padding:20px 22px; border-radius:var(--r-md); color:#fff;}
-  .din-strip div:nth-child(1){background:linear-gradient(150deg, var(--plum), #4E2E5C);}
-  .din-strip div:nth-child(2){background:linear-gradient(150deg, var(--coral), var(--coral-dark));}
-  .din-strip div:nth-child(3){background:linear-gradient(150deg, var(--teal), #0F5A51);}
-  .din-strip div:nth-child(4){background:linear-gradient(150deg, var(--sky), #2C5F8A);}
-  .din-strip b{font-family:var(--mono); font-size:1.3rem; display:block;}
-  .din-strip span{font-family:var(--mono); font-size:.65rem; text-transform:uppercase; letter-spacing:.08em; opacity:.85;}
-  .dir-table{width:100%; border-collapse:collapse; font-size:.88rem;}
-  .dir-table thead th{
-    text-align:left; font-family:var(--mono); font-size:.68rem; text-transform:uppercase; letter-spacing:.08em;
-    color:var(--ink-soft); padding:10px 16px; border-bottom:2px solid var(--line); font-weight:500;
-  }
-  .dir-table tbody td{padding:13px 16px; border-bottom:1px solid var(--line);}
-  .dir-table tbody tr:hover{background:var(--coral-tint);}
-  .dir-table td.entity{font-weight:500;}
-  .dir-table td.date{font-family:var(--mono); color:var(--ink-soft); white-space:nowrap;}
-  .dir-table td.role span{display:inline-block; background:var(--teal-tint); color:var(--teal); font-family:var(--mono); font-size:.7rem; text-transform:uppercase; letter-spacing:.04em; padding:4px 10px; border-radius:var(--r-pill);}
-  .table-scroll{overflow-x:auto; border-radius:var(--r-md); border:1px solid var(--line); background:var(--paper-hi); padding:6px;}
-  .din-note{font-size:.85rem; color:var(--ink-soft); max-width:70ch; margin-top:18px;}
 
   /* ---------- Projects ---------- */
   .project-grid{display:grid; grid-template-columns:repeat(3,1fr); gap:20px;}
@@ -394,7 +371,6 @@
       <ul class="links" id="navLinks">
         <li><a href="#about" data-section="about">About</a></li>
         <li><a href="#legacy" data-section="legacy">Legacy</a></li>
-        <li><a href="#directorships" data-section="directorships">Directorships</a></li>
         <li><a href="#projects" data-section="projects">Projects</a></li>
         <li><a href="#vision" data-section="vision">Vision</a></li>
       </ul>
@@ -569,50 +545,7 @@
       </table>
     </div>
   </section>
-
-  <!-- DIRECTORSHIPS -->
-  <section class="sheet" id="directorships" style="background:linear-gradient(180deg, transparent, #FBF6EC 12%, #FBF6EC 88%, transparent);">
-    <div class="wrap">
-      <div class="sheet-label plum">Corporate Record</div>
-      <h2 class="kicker-title reveal">A network of ventures, on public record.</h2>
-      <p class="reveal" style="max-width:64ch; color:var(--ink-soft); margin:14px 0 36px;">Ministry of Corporate Affairs filings record Ankit Aggarwal (DIN 00385982) as an active director across 15 registered Indian companies — the Devika flagship entities alongside allied hospitality, infrastructure and investment ventures.</p>
-
-      <div class="din-strip reveal">
-        <div><b>00385982</b><span>Director Identification Number</span></div>
-        <div><b>15</b><span>Active Directorships</span></div>
-        <div><b>2006</b><span>Earliest Directorship on Record</span></div>
-        <div><b>≤ 20</b><span>Statutory Directorship Cap (India)</span></div>
-      </div>
-
-      <div class="table-scroll reveal">
-        <table class="dir-table">
-          <thead>
-            <tr><th>Entity</th><th>Role</th><th>Director Since</th></tr>
-          </thead>
-          <tbody>
-            <tr><td class="entity">Vinayak Vanijya Limited</td><td class="role"><span>Director</span></td><td class="date">30-09-2006</td></tr>
-            <tr><td class="entity">Shomit Finance Limited</td><td class="role"><span>Director</span></td><td class="date">30-09-2006</td></tr>
-            <tr><td class="entity">Devika Promoters and Builders Private Limited</td><td class="role"><span>Director</span></td><td class="date">22-05-2007</td></tr>
-            <tr><td class="entity">Devika Gold Homz Private Limited</td><td class="role"><span>Director</span></td><td class="date">26-11-2007</td></tr>
-            <tr><td class="entity">Devika Universal Lands Private Limited</td><td class="role"><span>Director</span></td><td class="date">03-01-2014</td></tr>
-            <tr><td class="entity">Devika Universal Lands &amp; Building Private Limited</td><td class="role"><span>Director</span></td><td class="date">05-03-2014</td></tr>
-            <tr><td class="entity">Ultrascend Infratech Private Limited</td><td class="role"><span>Director</span></td><td class="date">28-01-2017</td></tr>
-            <tr><td class="entity">Imagitech Infrastructure Private Limited</td><td class="role"><span>Director</span></td><td class="date">29-03-2017</td></tr>
-            <tr><td class="entity">Vipshel Infotech Private Limited</td><td class="role"><span>Director</span></td><td class="date">08-01-2018</td></tr>
-            <tr><td class="entity">Rosegold Developers Private Limited</td><td class="role"><span>Director</span></td><td class="date">15-05-2018</td></tr>
-            <tr><td class="entity">Pinkgold Developers Private Limited</td><td class="role"><span>Director</span></td><td class="date">15-05-2018</td></tr>
-            <tr><td class="entity">Dailygreens Farm Fresh India Private Limited</td><td class="role"><span>Director</span></td><td class="date">10-05-2019</td></tr>
-            <tr><td class="entity">Sarvananda Hospitality Private Limited</td><td class="role"><span>Director</span></td><td class="date">11-10-2022</td></tr>
-            <tr><td class="entity">Trinity Suites Private Limited</td><td class="role"><span>Director</span></td><td class="date">10-05-2023</td></tr>
-            <tr><td class="entity">Greencaps Investment Private Limited</td><td class="role"><span>Director</span></td><td class="date">26-06-2023</td></tr>
-          </tbody>
-        </table>
-      </div>
-      <p class="din-note reveal">Under Indian company law, an individual may serve as director on up to 20 companies at once, no more than 10 of them public — figures sourced from MCA filings via MyCorporateInfo.</p>
-    </div>
-  </section>
-
-  <!-- PROJECTS -->
+<!-- PROJECTS -->
   <section class="sheet" id="projects">
     <div class="wrap">
       <div class="sheet-label sky">Key Developments</div>
@@ -701,7 +634,6 @@
         <ul>
           <li><a href="#about">About</a></li>
           <li><a href="#legacy">Legacy</a></li>
-          <li><a href="#directorships">Directorships</a></li>
           <li><a href="#projects">Projects</a></li>
           <li><a href="#vision">Vision</a></li>
         </ul>
@@ -745,7 +677,7 @@
   });
 
   // Active section highlighting
-  const trackedSections = ['about','legacy','directorships','projects','vision']
+  const trackedSections = ['about','legacy','projects','vision']
     .map(id => document.getElementById(id))
     .filter(Boolean);
   if ('IntersectionObserver' in window && trackedSections.length) {
